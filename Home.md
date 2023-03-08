@@ -6,3 +6,5 @@ Welcome to the HABET Documentation wiki! Below are links to pages that will dire
 | :---        |    :----:   | 
 | [Discussions](https://github.com/M2I-HABET/HABET_Documentation/wiki/Discussion)      | General Topics|
 | [Recovery](https://github.com/M2I-HABET/HABET_Documentation/wiki/Recovery)| Recovery procedures and launch day documentation| 
+| Flight | This is where mission control documentation will be |
+| Launch | Launch procedures and launch day documentation |
