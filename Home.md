@@ -1,6 +1,6 @@
 Welcome to the HABET Documentation wiki! Below are links to pages that will direct you to specific documentation.
 
-
+# Wiki Structure
 
 | Topic     | Description | 
 | :---        |    :----:   | 
