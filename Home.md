@@ -2,7 +2,7 @@ Welcome to the HABET Documentation wiki! Below are links to pages that will dire
 
 [Discussions](https://github.com/M2I-HABET/HABET_Documentation/wiki/Discussion)
 
-| Syntax      | Description | Test Text     |
+| Topic     | Description | Test Text     |
 | :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
+| [Discussions](https://github.com/M2I-HABET/HABET_Documentation/wiki/Discussion)      | Title       | Here's this   |
 | Paragraph   | Text        | And more      |
