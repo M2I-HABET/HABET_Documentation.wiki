@@ -10,3 +10,29 @@ flowchart TD
     D(Launch Director) --- T(Tank Boss) & L(Lift Boss) & Bal(Balloon Handlers)
     C(Recovery Director) --- dr(Driver) & miss(Mission Comms) & spot(Spotter)
 ```
+
+# Role Responsibilities 
+## Mission Manager
+A mission manager schedules readiness reviews to ensure all work is done and communicates between teams to guarantee that all procedures are followed. The mission manager usually stays in mission control.
+
+## Flight Team
+### Flight Director
+The flight director is the head of mission control. They will communicate to the launch and recovery directors via handheld radio. This means they will need their amateur radio license. More info can be found _here_. The type of information they might communicate to the recovery director is any updates from our tracking equipment or flight prediction.
+
+## Launch Team
+### Launch Director
+
+### Driver
+
+### Mission Comms
+
+### Spotter
+
+## Recovery Team
+### Recovery Director
+
+# Engineering Director
+The engineering director will also be the Engineering Team Lead on the project day. This person will make sure everything works with the electronics 
+
+## Recovery Team
+### Recovery Director
