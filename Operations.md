@@ -1,7 +1,7 @@
 # Operations
 | Topic| Description | 
 | :---        |    :----:   |
-| Templates | Documentation and procedure templates|
+| [Templates](https://github.com/M2I-HABET/HABET_Documentation/wiki/Templates) | Documentation and procedure templates|
 
 
 ## What does the operations team do?
