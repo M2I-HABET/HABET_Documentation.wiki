@@ -18,12 +18,17 @@ insert pictures here
 HABET is the oldest M2I project and even proceeds M2I by a few years. 
 
 
+<br>
+
+
+***
+
 
 # Team Structure
 HABET has two separate organizational charts. One for Launch side and the other for Project side.
 
 ## Launch
-The launch side of HABET will work on preparing and executing launches. This will overlap with the project side, but it's important to have people responsible for readiness reviews and checking equipment. 
+The launch side of HABET will work on preparing and executing launches. This will overlap with the project side, but having people responsible for readiness reviews and checking equipment is important. 
 
 More info about the Launch org chart and roles can be found [here](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch).
 
