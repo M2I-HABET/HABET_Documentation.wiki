@@ -10,6 +10,8 @@ Our launch documentation on Cybox is found [Here](https://iastate.app.box.com/fo
 |[Recovery Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Recovery-Team) | Information for the Recovery Team |
 
 
+***
+
 # Launch Side Org Chart
 ```mermaid
 %%{ init: { 'flowchart': { 'curve': 'stepBefore' } } }%%
@@ -19,6 +21,8 @@ flowchart TD
     D(Launch Director) --- T(Tank Boss) & L(Lift Boss) & Bal(Balloon Handlers)
     C(Recovery Director) --- dr(Driver) & miss(Mission Comms) & spot(Spotter)
 ```
+
+***
 
 # Role Responsibilities 
 ## Mission Manager
