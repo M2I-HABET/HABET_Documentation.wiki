@@ -1,6 +1,13 @@
 This page holds all documentation for our Launch Team!
 Our launch documentation on Cybox is found [Here](https://iastate.app.box.com/folder/186334370848)
 
+# Launch Structure
+
+| Topic     | Description | 
+| :---        |    :----:   | 
+|Launch Team| Documentation and procedures for the launch team|
+|Flight Team| Documentation for mission control|
+|Recovery Team | Information for the Recovery Team |
 
 
 # Launch Side Org Chart
