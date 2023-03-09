@@ -11,7 +11,7 @@ insert pictures here
 ### Example Payloads
 insert pictures here
 
-### Launch
+### Launching a Balloon
 insert pictures here
 
 ## History
