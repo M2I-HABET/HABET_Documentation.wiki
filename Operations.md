@@ -1,4 +1,4 @@
-# Operations
+# Operations Structure
 | Topic| Description | 
 | :---        |    :----:   |
 | [Templates](https://github.com/M2I-HABET/HABET_Documentation/wiki/Templates) | Documentation and procedure templates|
