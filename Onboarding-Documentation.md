@@ -14,6 +14,9 @@ insert pictures here
 ### Launching a Balloon
 insert pictures here
 
+<br>
+
+
 ## History
 HABET is the oldest M2I project and even proceeds M2I by a few years. 
 
@@ -37,6 +40,9 @@ The project side of HABET will work on aiding Launch side by improving equipment
 
 
 More info on the project side can be found [here](https://github.com/M2I-HABET/HABET_Documentation/wiki/Project).
+
+<br>
+
 
 
 
