@@ -1,5 +1,30 @@
 This page acts as a hub that can be used to find specific teams related to launching, tracking, and recovering the balloon.
 | Topic     | Description | 
 | :---        |    :----:   | 
-| [Lift Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch-Documentation)| Launch procedures and launch day documentation |
-| [Mission Control Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Flight-Documentation) | This is where mission control documentation will be |
+| [Balloon Procedure](https://github.com/M2I-HABET/HABET_Documentation/wiki/Balloon-Procedure)| How to for balloons |
+| [Balloon Documentation](https://github.com/M2I-HABET/HABET_Documentation/wiki/Balloon-Documentation)| Current balloons in use|
+| [Launch Platform](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch-Platform)| Documentation on our launch platform|
+| [Launch Team Equipment Training](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch-Team-Equipment-Training)| How to use equipment safely|
+
+<br>
+
+***
+
+# Launch Team Overview
+## What do we do?
+### Prelaunch
+
+
+<br>
+
+### Launch Day
+
+
+<br>
+
+
+### Post Launch
+
+
+<br>
+
