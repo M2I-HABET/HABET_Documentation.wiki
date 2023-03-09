@@ -1,7 +1,46 @@
-This page holds all documentation for our flights!
+This page holds all documentation for our flight team!
 
-| Topic| Description | 
+| Topic     | Description | 
 | :---        |    :----:   | 
-| Mission Control     | Documents relating to mission control responsibilities and processes| 
-| Launch Day Procedure | Review of what mission control does during launches| 
-| Engineering | Documents pertaining to the engineering team and their responsibilities and procedures |
+| [Mission Control Software](https://github.com/M2I-HABET/HABET_Documentation/wiki/Mission-Control-Software)| How to run the mission control software |
+
+
+<br>
+
+***
+
+# Flight Team Overview
+## What do we do?
+### Prelaunch
+
+
+<br>
+
+### Launch Day
+
+
+<br>
+
+
+### Post Launch
+
+
+<br>
+
+
+***
+
+
+# Mission Control
+### Equipment
+
+
+<br>
+
+
+### Etc...
+
+
+<br>
+
+
