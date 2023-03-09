@@ -39,17 +39,22 @@ A mission manager schedules readiness reviews to ensure all work is done and com
 ### Flight Director
 The flight director is the head of mission control. They will communicate to the launch and recovery directors via handheld radio. This means they will need their amateur radio license. More info can be found [here](http://www.arrl.org/getting-your-technician-license). The type of information they might communicate to the recovery director is any updates from our tracking equipment or flight prediction.
 
+### FAA Contact Officer
+
+### Science Director
+
 <br>
 
 
 ## Launch Team
 ### Launch Director
 
-### Driver
+### Tank Boss
 
-### Mission Comms
+### Lift Boss
 
-### Spotter
+### Balloon Handlers
+
 
 
 <br>
@@ -57,6 +62,16 @@ The flight director is the head of mission control. They will communicate to the
 
 ## Recovery Team
 ### Recovery Director
+
+
+### Driver
+
+
+### Mission Comms
+
+
+### Spotter
+
 
  <br>
 
