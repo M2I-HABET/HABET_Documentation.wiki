@@ -31,7 +31,7 @@ More info about the Launch org chart and roles can be found [here](https://githu
 The project side of HABET will work on aiding Launch side by improving equipment and creating payloads. The two main pillars of Project side are engineering and operations. Any other teams added will vary from semester to semester based on project needs.
 
 
-More info on the project side can be found _here_.
+More info on the project side can be found [here](https://github.com/M2I-HABET/HABET_Documentation/wiki/Project).
 
 
 
