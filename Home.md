@@ -4,7 +4,6 @@ Welcome to the HABET Documentation wiki! Below are links to pages that will dire
 
 | Topic     | Description | 
 | :---        |    :----:   | 
-| Team | Org charts and team structure|
 | [Discussions](https://github.com/M2I-HABET/HABET_Documentation/wiki/Discussion)      | General Topics|
 | [Onboarding](https://github.com/M2I-HABET/HABET_Documentation/wiki/Onboarding-Documentation)| Documentation for new members |
 | [Launch](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch) | Central Hub for all Launch side documentation |
