@@ -1,5 +1,5 @@
 This page holds all documentation for our flight team!
-
+# Flight Team Structure
 | Topic     | Description | 
 | :---        |    :----:   | 
 | [Mission Control Software](https://github.com/M2I-HABET/HABET_Documentation/wiki/Mission-Control-Software)| How to run the mission control software |
