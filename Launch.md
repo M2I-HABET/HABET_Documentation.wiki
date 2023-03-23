@@ -28,6 +28,19 @@ flowchart TD
 
 ***
 
+# Mission Designation Code
+
+Symbol or​ Letter​ | Meaning​
+-- | --
+#​ | Mission Number​
+L​ | Under 12lb​
+H​ | Over 12lb​
+S​ | Simulated​
+T​ | Tethered​
+X​ | Experimental​
+A-Z​ | Flight number​
+
+
 # Role Responsibilities 
 ## Mission Manager
 A mission manager schedules readiness reviews to ensure all work is done and communicates between teams to guarantee that all procedures are followed. The mission manager usually stays in mission control.
