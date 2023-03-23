@@ -6,9 +6,9 @@ Our launch documentation on Cybox is found [Here](https://iastate.app.box.com/fo
 
 | Topic     | Description | 
 | :---        |    :----:   | 
-|[Launch Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch-Team)| Documentation and procedures for the launch team|
-|[Flight Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Flight-Team)| Documentation for mission control|
-|[Recovery Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Recovery-Team) | Information for the Recovery Team |
+|[Launch Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch-Team)| Launch Team Documentation Templates|
+|[Flight Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Flight-Team)| Mission Control Documentation Templates|
+|[Recovery Team](https://github.com/M2I-HABET/HABET_Documentation/wiki/Recovery-Team) | Recovery Team Documentation Templates |
  <br>
 
 ***
