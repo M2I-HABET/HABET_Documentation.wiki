@@ -6,7 +6,7 @@ Welcome to the HABET Documentation wiki! Below are links to pages that will dire
 | :---        |    :----:   | 
 | [Help Forum](https://github.com/M2I-HABET/HABET_Documentation/wiki/Discussion)      | General Topics and How-To's for navigating the Wiki|
 | [Onboarding](https://github.com/M2I-HABET/HABET_Documentation/wiki/Onboarding-Documentation)| Bringing on New Members Documentation |
-| [Launch Preparation Documentation](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch) | Launch Team, Flight Team, Recovery Team Documentation Templates|
+| [Launch Preparation Documentation](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch) | Launch Team, Flight Team, Recovery Team Documentation|
 | [Project Documentation](https://github.com/M2I-HABET/HABET_Documentation/wiki/Project) | Operations and Engineering Documentation |
 | [Current Flights](https://github.com/M2I-HABET/HABET_Documentation/wiki/Past-Flight-Documentation) | Documents related to the current flight|
 | [Flown Flights](https://github.com/M2I-HABET/HABET_Documentation/wiki/Past-Flight-Documentation) | All documents related to each previously flown  Flight|
