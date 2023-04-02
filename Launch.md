@@ -90,3 +90,21 @@ The flight director is the head of mission control. They will communicate to the
 
 # Engineering Director
 The engineering director will also be the Engineering Team Lead on the project day. This person will make sure everything works with the electronics. 
+
+# Launch Prediction and Weather
+## Weather Models
+GFS - This model is used by NOAA and is most accurate 48-72 hours out in the US.
+ECMWF - This model is the European model and is accurate longer term over 1-2 weeks.
+METARs
+If there are strong differences between these models, it means there are discrepancies. 
+
+## Weather on Launch Day
+On launch day you should be checking Ames 
+
+High wind speed and wind gusts usually mean that a front is moving through. This will not be good for a launch.
+
+[https://aviationweather.gov/taf/data?ids=KDSM&format=decoded&date=&submit=Get+TAF+data](https://aviationweather.gov/taf/data?ids=KDSM&format=decoded&date=&submit=Get+TAF+data)
+
+[www.windy.com](https://www.windy.com/?42.051,-93.691,5)
+
+[predict.sondehub.org/](https://predict.sondehub.org/)
