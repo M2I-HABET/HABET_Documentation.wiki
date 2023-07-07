@@ -16,9 +16,9 @@ The HABET timeline indicates where in the procedures the HABET team is for prepp
 
 The following images are used to visually indicate where we are at with the timeline.  The timeline is color-coded to make it easy to see the current status.  The color key is below.
 
-<span style="color:dodgerblue;">**Blue - In progress.**</span><span style="color:dodgerblue;"> </span>  That readiness review has been scheduled, and the team is working towards a successful readiness review.
+<style>p{color:blue}**Blue - In progress.**</style>  That readiness review has been scheduled, and the team is working towards a successful readiness review.
 
-<span style="color:darkgreen;">**Green - GO condition.**</span><span style="color:darkgreen;"> </span>  The readiness review is a GO and has passed.  The team will schedule the next review, or LRR will make final preparations for launch.
+**Green - GO condition.**  The readiness review is a GO and has passed.  The team will schedule the next review, or LRR will make final preparations for launch.
 
 <span style="color:red;">**Red - NO GO**</span><span style="color:red;"> </span> - The readiness review did not pass.  This could be due to a problem with the spacecraft or a problem with the flight path, or a problem with the weather at launch.  A NO-GO often means the readiness review will be rescheduled.  In some events, it could mean the launch will be scrubbed.
 
@@ -28,11 +28,13 @@ The following images are used to visually indicate where we are at with the time
 
 ![FRR in Progress](https://github.com/M2I-HABET/HABET_Documentation/blob/main/images/FRR_prog.png)
 
-![](images/FRR_prog.png)
+![FRR NOGO](https://github.com/M2I-HABET/HABET_Documentation/blob/main/images/FRR_nogo.png)
 
-![](images/FRR_nogo.png)
+![FRR GO](https://github.com/M2I-HABET/HABET_Documentation/blob/main/images/FRR_go.png)
 
-![](images/FRR_go.png)
+
+***
+
 
 **ERR - Engineering Readiness Review**.  This review is mainly to establish that the spacecraft is ready for launch.  Typically this review is 3-5 days before launch.  At this point, at least 90% of the spacecraft is operational, and the tracking system and critical components must be 100% ready.
 
