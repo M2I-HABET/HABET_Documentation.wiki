@@ -16,7 +16,7 @@ The HABET timeline indicates where in the procedures the HABET team is for prepp
 
 The following images are used to visually indicate where we are at with the timeline.  The timeline is color-coded to make it easy to see the current status.  The color key is below.
 
-<style>p{color:blue}**Blue - In progress.**</style>  That readiness review has been scheduled, and the team is working towards a successful readiness review.
+<style>p{color:blue;}**Blue - In progress.**</style>  That readiness review has been scheduled, and the team is working towards a successful readiness review.
 
 **Green - GO condition.**  The readiness review is a GO and has passed.  The team will schedule the next review, or LRR will make final preparations for launch.
 
