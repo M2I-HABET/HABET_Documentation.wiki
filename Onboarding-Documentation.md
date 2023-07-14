@@ -13,13 +13,30 @@ HABET designs, builds, launches, and recovers spacecraft that will carry out a v
 ### FAA - Federal Aviation Administration
 The FAA is the federal government entity that oversees the National Air Space (NAS). As our flights are conducted in the NAS and under Federal Aviation Regulation (FAR) 101, we often work with and coordinate with the FAA.
 
+### Avionics
+Avionics are the electronics used to support all aspects of a mission for a HABET flight. Avionics have the following core responsibilities:
+
+* Monitor, process, and relay data as needed
+* Collect and transmit information used to track the spacecraft
+* Monitor and relay power information
+* Monitor and control payloads as needed
+
 ### Spacecraft
-The mechanical infrastructure and avionics that allows for the execution of a mission.
+The mechanical infrastructure and avionics that allows for the execution of a mission. A spacecraft must have the following capabilities:
+
+* Protect Avionics from hard shocks and insulate from the harsh near-space environment
+* Protect payloads (if required) from the harsh near-space environment
+* Provide a support structure for Avionics to be mounted to
+* Provide a support structure for payloads to be mounted to
+
+More information on our current Spacecraft configurations can be found here - [HABET Spacecraft](https://github.com/M2I-HABET/HABET_Documentation/wiki/HABET-Spacecrafts)
 
 ### Payload
 Scientific instrumentation or object of interest that is flown on a HABET spacecraft.
 
 ### 
+
+***
 
 ## Project Organization
 HABET is divided into three teams, Operations, Engineering, and Research, Development, and Payload Integration (RD&PI).
