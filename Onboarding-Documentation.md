@@ -9,6 +9,13 @@ _Please note that links to Canvas require that you are an enrolled student at IS
 ## HABET Basics
 HABET designs, builds, launches, and recovers spacecraft that will carry out a variety of missions. HABET designs and builds the spacecraft and all support hardware needed for a mission. HABET also executes the operations required to launch, track, and recover both the spacecraft and any data or payloads carried on board the spacecraft. 
 
+
+## History
+HABET is the oldest project in Make to Innovate and even pre-dates Make to Innovate itself. The project began in 1996 under the Iowa Space Grant Consortium. It was a collaboration between ISGC and a local amateur radio group with experience doing High Altitude Balloons (HAB). Later, HABET would be moved under the Spacecraft Systems and Operations Lab (SSOL). In 2006, Prof. Matthew Nelson took over the SSOL and its associated projects (HABET and CySat). Later, the SSOL would become the Spacecraft Systems and Controls Lab (SSCL), and a new project, MAVRIC, would join the lab. In 2011, the SSCL was shut down, and those existing projects, plus others in the department, were all moved to under Make to Innovate under Prof. Nelson's leadership. 
+
+HABET has conducted over 250 flights, and Prof. Nelson has overseen at least 150 of those flights. The project has continued to have an excellent track record with about a 90% success rate in flying and recovering spacecraft. It has a near-perfect safety record in executing all phases of a flight.
+
+
 ## Glossary
 ### FAA - Federal Aviation Administration
 The FAA is the federal government entity that oversees the National Air Space (NAS). As our flights are conducted in the NAS and under Federal Aviation Regulation (FAR) 101, we often work with and coordinate with the FAA.
@@ -64,32 +71,4 @@ insert pictures here
 <br>
 
 
-## History
-HABET is the oldest M2I project and even proceeds M2I by a few years. 
-
-
-<br>
-
-
 ***
-
-
-# Team Structure
-HABET has two separate organizational charts. One for Launch side and the other for Project side.
-
-## Launch
-The launch side of HABET will work on preparing and executing launches. This will overlap with the project side, but having people responsible for readiness reviews and checking equipment is important. 
-
-More info about the Launch org chart and roles can be found [here](https://github.com/M2I-HABET/HABET_Documentation/wiki/Launch).
-
-## Project
-The project side of HABET will work on aiding Launch side by improving equipment and creating payloads. The two main pillars of Project side are engineering and operations. Any other teams added will vary from semester to semester based on project needs.
-
-
-More info on the project side can be found [here](https://github.com/M2I-HABET/HABET_Documentation/wiki/Project).
-
-<br>
-
-
-
-
