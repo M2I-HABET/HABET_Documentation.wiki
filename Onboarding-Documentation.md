@@ -1,9 +1,37 @@
 # Overview
-HABET is M2I's high-altitude balloon project!
+The High Altitude Balloon Experiments in Technology (HABET) project in Make to Innovate (M:2:I) designs, builds and launches high-altitude balloons. HABET is a Service project in M:2:I, which means it is designed to carry out client missions. These can be internal or external clients. HABET has flown missions for faculty, staff, and students at ISU, but also missions for the University of Iowa, NASA, Stanford, ISGC, and many others.
+
+This documentation serves for onboarding new team members to the HABET program. It provides an overview of the project, a common knowledge database, and training materials students should read. Most of the training programs also have requirements to take and pass quizzes to demonstrate your understanding of the material. These can be found on Canvas and will be linked here.
+
+_Please note that links to Canvas require that you are an enrolled student at ISU and that you have been added to the HABET Training Module._
 
 # About HABET
-## What do we do here?
-We launch spacecraft with scientific payloads onboard. 
+## HABET Basics
+HABET designs, builds, launches, and recovers spacecraft that will carry out a variety of missions. HABET designs and builds the spacecraft and all support hardware needed for a mission. HABET also executes the operations required to launch, track, and recover both the spacecraft and any data or payloads carried on board the spacecraft. 
+
+## Glossary
+### FAA - Federal Aviation Administration
+The FAA is the federal government entity that oversees the National Air Space (NAS). As our flights are conducted in the NAS and under Federal Aviation Regulation (FAR) 101, we often work with and coordinate with the FAA.
+
+### Spacecraft
+The mechanical infrastructure and avionics that allows for the execution of a mission.
+
+### Payload
+Scientific instrumentation or object of interest that is flown on a HABET spacecraft.
+
+### 
+
+## Project Organization
+HABET is divided into three teams, Operations, Engineering, and Research, Development, and Payload Integration (RD&PI).
+
+### Operations
+The operations team develops and carries out all operations to successfully launch, track, and recover the spacecraft. This includes setting up and conducting all readiness reviews, preparing and filling out all documents, coordinating with the FAA, and conducting the flights. Operations play a major role in making sure that all flights are conducted to be safe and successful. 
+
+### Engineering
+The engineering team develops and builds the essential hardware for safe and successful missions. This includes the spacecraft's mechanical and electrical aspects and much of the support equipment. Engineering works closely with both the Operations and the RD&PI team to develop hardware that is flown or used to support a HABET mission.
+
+### Research, Development, and Payload Integration (RD&PI)
+The RD&PI team is there to develop cutting-edge technology for future HABET missions. This can be for developing new technology that improves or enhances any aspect of a HABET mission. In addition to R&D work, this team is also responsible for integrating payloads into the current HABET spacecraft. This requires collecting all client information and working with the client regularly to ensure the payload can be integrated into the spacecraft. 
 
 ### Anatomy of a Spacecraft
 insert pictures here
