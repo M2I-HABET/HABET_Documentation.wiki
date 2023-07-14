@@ -21,6 +21,8 @@ Avionics are the electronics used to support all aspects of a mission for a HABE
 * Monitor and relay power information
 * Monitor and control payloads as needed
 
+HABET refers to its avionics system as the HABET Electrical System (HES). Additional information on HES can be found here - 
+
 ### Spacecraft
 The mechanical infrastructure and avionics that allows for the execution of a mission. A spacecraft must have the following capabilities:
 
