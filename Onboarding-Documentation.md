@@ -30,6 +30,12 @@ Avionics are the electronics used to support all aspects of a mission for a HABE
 
 HABET refers to its avionics system as the HABET Electrical System (HES). Additional information on HES can be found here - [HABET Electrical System](https://github.com/M2I-HABET/HABET_Documentation/wiki/HABET-Electrical-System-(HES))
 
+### Backup Emergency Recovery Transmitter (B.E.R.T.)
+BERT is a backup unit flown on all HABET flights. It is an independent unit with its own GPS, processor, radio, and power system independent from the main avionics system. BERT is designed to also survive hard landings and is in a water-tight enclosure in case of water landings. An iridium modem is used so that tracking can be done from just about anywhere. 
+
+### High Altitude Report (HAR)
+HAR is the main avionics system that allows us to track, receive telemetry data, and control various aspects of the spacecraft. HAR uses the Sparkfun MicroMod system to swap out different processors depending on the mission and attach different sensors through the QWIIC connector. 
+
 ### Spacecraft
 The mechanical infrastructure and avionics that allows for the execution of a mission. A spacecraft must have the following capabilities:
 
@@ -41,9 +47,8 @@ The mechanical infrastructure and avionics that allows for the execution of a mi
 More information on our current Spacecraft configurations can be found here - [HABET Spacecraft](https://github.com/M2I-HABET/HABET_Documentation/wiki/HABET-Spacecrafts)
 
 ### Payload
-Scientific instrumentation or object of interest that is flown on a HABET spacecraft.
+A Scientific instrument or object of interest that is flown on a HABET spacecraft.
 
-### 
 
 ***
 
@@ -60,15 +65,14 @@ The engineering team develops and builds the essential hardware for safe and suc
 The RD&PI team is there to develop cutting-edge technology for future HABET missions. This can be for developing new technology that improves or enhances any aspect of a HABET mission. In addition to R&D work, this team is also responsible for integrating payloads into the current HABET spacecraft. This requires collecting all client information and working with the client regularly to ensure the payload can be integrated into the spacecraft. 
 
 ### Anatomy of a Spacecraft
-insert pictures here
+HABET has three different types of spacecraft. Gemini, Orion, and Regel. All spacecraft use a 3D-printed interior to support our avionics and payloads and an outer shell that uses foam to help protect and insulate the spacecraft. The spacecraft is designed to protect and insulate and be easy to use and modify based on the mission at hand. 
 
-### Example Payloads
-insert pictures here
+### Payloads
+HABET has designed its spacecraft and avionics to help support multiple types of payloads. HABET can provide both power and data through a single USB connector. This USB connector can provide up to 5 watts of power (5V @ 1A) and data speeds up to 19,200 bps. Information is then sent down through our high-speed 5.8 GHz link.
 
-### Launching a Balloon
-insert pictures here
+# Conclusion and next steps
+This concludes an overview of what HABET is, some basics on our spacecraft, and how we conduct our missions. Students wanting to participate in upcoming missions should now visit the Canvas HABET Training page. You will need to take the HABET Basic Training and then at least one other team training, depending on which team you wish to help. Students are encouraged to do all pieces of training so they are familiar with all aspects of a HABET flight.
 
-<br>
 
 
 ***
